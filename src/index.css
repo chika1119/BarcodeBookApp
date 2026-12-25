@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    font-family:
+      ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI",
+      "Yu Gothic UI", "Meiryo", "Hiragino Sans", sans-serif;
+    color: #37352f;
+    background-color: #ffffff;
+  }
+}
+
+/* Notion風の控えめなスクロールバー */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d9d9d6;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c2c1bc;
+}
